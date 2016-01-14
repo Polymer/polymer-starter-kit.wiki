@@ -1,11 +1,11 @@
 ## To auto deploy PSK using Travis-CI you need to do the following:
 
 1. Use `firebase login:ci` to generate authentication token
-2. Add Environment Variable called FIREBASE_TOKEN,  put generated token in Value field 
+2. Add Environment Variable called `FIREBASE_TOKEN`,  put generated token in Value field 
 3. Make sure you put double quotes around token in Value field 
 4. Go to https://travis-ci.org/PolymerElements/polymer-starter-kit/settings to do so
-5. Do not use  --non-interactive option for firebase deploy when using a token. It causes authentication error
-6. Don't put {} around $FIREBASE_TOKEN as some of the examples show
+5. Do not use  `--non-interactive` option for firebase deploy when using a token. It causes authentication error
+6. Don't put {} around `$FIREBASE_TOKEN` as some of the examples show
 
 ## Firebase deploy
 See current at https://github.com/PolymerElements/polymer-starter-kit/blob/master/travis-runner.sh#L23
